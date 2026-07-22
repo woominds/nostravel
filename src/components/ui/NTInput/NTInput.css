@@ -1,0 +1,145 @@
+.nt-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: 1px solid var(--nt-color-border);
+  border-radius: var(--nt-radius-md);
+  background: var(--nt-color-surface);
+  transition:
+    border-color var(--nt-duration-fast) var(--nt-easing-standard),
+    box-shadow var(--nt-duration-fast) var(--nt-easing-standard),
+    background-color var(--nt-duration-fast) var(--nt-easing-standard);
+}
+
+.nt-input:hover:not(.nt-input--disabled) {
+  border-color: var(--nt-color-border-strong);
+}
+
+.nt-input:hover:not(.nt-input--disabled) {
+  border-color: var(--nt-color-border-strong);
+}
+
+.nt-input:focus-within:not(.nt-input--disabled) {
+  border-color: var(--nt-color-border-strong);
+  box-shadow: 0 0 0 4px rgb(255 99 74 / 12%);
+}
+
+.nt-input--sm {
+  min-height: var(--nt-control-sm);
+}
+
+.nt-input--md {
+  min-height: var(--nt-control-md);
+}
+
+.nt-input--error {
+  border-color: var(--nt-color-danger);
+}
+
+.nt-input--error:focus-within {
+  border-color: var(--nt-color-danger);
+  box-shadow: 0 0 0 3px rgb(200 58 58 / 15%);
+}
+
+.nt-input--disabled {
+  background: var(--nt-color-surface-disabled);
+  color: var(--nt-color-muted);
+}
+
+.nt-input__control {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0 var(--nt-space-5);
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--nt-color-text);
+  font-size: var(--nt-font-size-base);
+}
+
+.nt-input--sm .nt-input__control {
+  font-size: var(--nt-font-size-sm);
+}
+
+.nt-input__control::placeholder {
+  color: var(--nt-color-placeholder);
+}
+
+.nt-input__control:disabled {
+  cursor: not-allowed;
+  color: var(--nt-color-muted);
+}
+
+.nt-input--has-leading .nt-input__control {
+  padding-left: var(--nt-space-3);
+}
+
+.nt-input--has-trailing .nt-input__control {
+  padding-right: var(--nt-space-3);
+}
+
+.nt-input__icon,
+.nt-input__actions {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.nt-input__icon--leading {
+  padding-left: var(--nt-space-5);
+}
+
+.nt-input__icon--trailing {
+  padding-right: var(--nt-space-5);
+}
+
+.nt-input__icon {
+  color: var(--nt-color-muted);
+}
+
+.nt-input__icon svg,
+.nt-input__action svg {
+  width: 16px;
+  height: 16px;
+}
+
+.nt-input__actions {
+  gap: var(--nt-space-1);
+  padding-right: var(--nt-space-2);
+}
+
+.nt-input__action {
+  display: inline-grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: var(--nt-radius-sm);
+  background: transparent;
+  color: var(--nt-color-muted);
+  cursor: pointer;
+}
+
+.nt-input__action:hover:not(:disabled) {
+  background: var(--nt-color-surface-subtle);
+  color: var(--nt-color-text);
+}
+
+.nt-input__action:focus-visible {
+  outline: none;
+  box-shadow: var(--nt-focus-ring);
+}
+
+.nt-input__action:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.nt-input__control:focus,
+.nt-input__control:focus-visible {
+  outline: none;
+  box-shadow: none;
+}

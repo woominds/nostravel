@@ -1,0 +1,44 @@
+.nt-field {
+  display: grid;
+  gap: var(--nt-space-3);
+  min-width: 0;
+}
+
+.nt-field__label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--nt-space-4);
+}
+
+.nt-field__label {
+  color: var(--nt-color-text);
+  font-size: var(--nt-font-size-sm);
+  font-weight: var(--nt-font-weight-semibold);
+}
+
+.nt-field__required {
+  color: var(--nt-color-danger);
+}
+
+.nt-field__optional,
+.nt-field__counter {
+  color: var(--nt-color-muted);
+  font-size: var(--nt-font-size-xs);
+  font-weight: var(--nt-font-weight-regular);
+}
+
+.nt-field__control {
+  min-width: 0;
+}
+
+.nt-field__message {
+  margin: 0;
+  color: var(--nt-color-muted);
+  font-size: var(--nt-font-size-xs);
+  line-height: var(--nt-line-height-normal);
+}
+
+.nt-field__message--error {
+  color: var(--nt-color-danger);
+}

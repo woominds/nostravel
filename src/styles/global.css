@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  font-family: var(--nt-font-family);
+  background: var(--nt-color-background);
+  color: var(--nt-color-text);
+  font-size: var(--nt-font-size-base);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--nt-color-background);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--nt-color-primary-500);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--nt-color-primary-100);
+  color: var(--nt-color-text);
+}
+
+.nt-eyebrow {
+  margin: 0 0 var(--nt-space-3);
+  color: var(--nt-color-primary-600);
+  font-size: var(--nt-font-size-xs);
+  font-weight: var(--nt-font-weight-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nt-inline-link {
+  color: var(--nt-color-primary-600);
+  font-weight: var(--nt-font-weight-semibold);
+  text-decoration: none;
+}
+
+.nt-inline-link:hover {
+  text-decoration: underline;
+}
+
+.nt-not-found {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: var(--nt-space-8);
+}
+
+.nt-not-found__card {
+  width: min(100%, 440px);
+  padding: var(--nt-space-9);
+  border: 1px solid var(--nt-color-border);
+  border-radius: var(--nt-radius-lg);
+  background: var(--nt-color-surface);
+  box-shadow: var(--nt-shadow-sm);
+}
